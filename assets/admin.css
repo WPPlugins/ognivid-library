@@ -1,0 +1,10 @@
+/* OGNIVID Library admin page (wp-admin → OGNIVID Library). */
+.ognivid-lib-license .card { max-width: 640px; padding: 20px 24px; }
+.ognivid-lib-license .ognivid-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.ognivid-lib-license .ognivid-row input[type=text] { flex: 1; min-width: 260px; }
+.ognivid-lib-license dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 16px 0; }
+.ognivid-lib-license dt { font-weight: 600; }
+.ognivid-lib-license dd { margin: 0; }
+.ognivid-lib-license .ognivid-status--ok { color: #00a32a; }
+.ognivid-lib-license .ognivid-status--warn { color: #996800; }
+.ognivid-lib-license .ognivid-status--bad { color: #d63638; }
